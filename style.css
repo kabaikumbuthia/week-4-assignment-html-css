@@ -1,0 +1,16 @@
+/* Global styling */
+body { margin: 0; font-family: Arial, sans-serif; text-align: center; }
+
+/* Flexbox for header & nav */
+.header, .nav, .footer { padding: 1rem; background: #333; color: #fff; }
+.nav { display: flex; justify-content: center; gap: 1rem; }
+
+/* Grid layout for main cards */
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; padding: 1rem; }
+.card { background: #f4f4f4; padding: 2rem; border-radius: 8px; }
+
+/* Responsive media query */
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; } /* Stack cards */
+  .nav { flex-direction: column; }      /* Vertical nav */
+}
