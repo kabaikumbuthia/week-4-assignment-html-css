@@ -1,4 +1,4 @@
-Responsive Flexbox & Grid Layout
+**Responsive Flexbox & Grid Layout**
 
 This project demonstrates a responsive web layout using HTML5, CSS Flexbox, and CSS Grid. It is designed to be simple, readable, and adaptable across different screen sizes.
 
